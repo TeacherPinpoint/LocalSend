@@ -185,3 +185,4 @@ appareils du réseau local — sans serveur, sans compte, sans limite de taille.
 > Sous Windows, choisissez **Informations complémentaires → Exécuter quand même** si nécessaire.
 
 [⬆️ English](#top) · [Deutsch](#deutsch)
+ 
